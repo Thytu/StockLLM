@@ -21,7 +21,7 @@ LOL he's actually the author of the blog post. Puting the temperature to 0 seems
 
 ## 29-10-23
 
-Based on the previous experiment I observe a huge impact from the inital prompt to the final model result (way more than batching for example). I'll thuse spend a good amount of time on finetuning my prompt. Also the dataset does not follow chess algebraic notation and Mistral-7B seems to be familiar with it. I should create a script to transform tha dataset to the algebraic notation.
+Based on the previous experiment I observe a huge impact from the initial prompt to the final model result (way more than batching for example). I'll thus spend a good amount of time on finetuning my prompt. Also the dataset does not follow chess algebraic notation and Mistral-7B seems to be familiar with it. I should create a script to transform the dataset to the algebraic notation.
 
 Each run takes me around 8h on a V100S for 1k training step where I can perfom the double amount of training step and a 4x batch size on a H100. However the H100 seems to spend most (+90%) of its time accessing memory meaning I might be able to improve those numbers.
 
